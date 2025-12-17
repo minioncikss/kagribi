@@ -1,2 +1,2 @@
 # kagribi
-es nezinu 
+
